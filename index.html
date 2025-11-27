@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mini Social Media App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>Mini Social Media</h1>
+        <p class="subtitle">Simple social media demo</p>
+      </header>
+
+      <section class="top-panel">
+        <div class="card">
+          <h2>Create User</h2>
+          <form id="createUserForm">
+            <label>
+              Username
+              <input type="text" id="usernameInput" required />
+            </label>
+            <label>
+              Full name
+              <input type="text" id="fullNameInput" />
+            </label>
+            <label>
+              Bio
+              <textarea id="bioInput" rows="2"></textarea>
+            </label>
+            <button type="submit">Create User</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2>Current User</h2>
+          <label>
+            Select user
+            <select id="currentUserSelect"></select>
+          </label>
+          <div id="currentUserProfile" class="profile-box">
+            <p>No user selected.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Create Post</h2>
+        <form id="createPostForm">
+          <textarea
+            id="postContentInput"
+            rows="3"
+            placeholder="What's on your mind?"
+            required
+          ></textarea>
+          <button type="submit">Post</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Feed</h2>
+        <div id="postsContainer" class="posts"></div>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
